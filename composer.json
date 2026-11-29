@@ -1,0 +1,20 @@
+{
+    "name": "sabirovexe/pizza-app",
+    "description": "Демонстрация работы библиотеки пиццерии",
+    "type": "project",
+    "repositories": [
+        {
+            "type": "vcs",
+            "url": "https://github.com/SABIROVexe/lw-6-php"
+        }
+    ],
+    "require": {
+        "php": "^8.1",
+        "vendor/pizza-library": "dev-main"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    }
+}
